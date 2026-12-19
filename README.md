@@ -1,6 +1,6 @@
 <h1 align="left">Hi 👋, I'm Amirreza Jolani Mameghani</h1>
 <h3 align="left">A passionate fullstack developer with a growing obsession with AI 🤖</h3>
-<h4>my Other account is [AmirrezaJM](https://github.com/AmirrezaJM)</h4>
+<h4>my other account is https://github.com/AmirrezaJM</h4>
 
 - 🚀 I'm currently a Fullstack Engineer at **Pillar** and super excited to continue growing and building great things with the team! 🎉
 
